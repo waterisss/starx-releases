@@ -1,1 +1,2 @@
 # StarX blocked keys (SHA-256, first 32 characters). Managed by StarX KeyGen.
+69627581696c55a0e70bc4f13f8533c7
